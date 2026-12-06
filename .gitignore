@@ -1,0 +1,29 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Runtime logs
+*.log
+campusai_execution_logs*.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Testing cache
+.pytest_cache/
